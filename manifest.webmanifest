@@ -1,0 +1,23 @@
+{
+  "name": "Stitchora: Custom Boutique Tailoring",
+  "short_name": "Stitchora",
+  "description": "Save your measurements, book custom stitching and track orders. Chandigarh · Mohali · Panchkula.",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffaf6",
+  "theme_color": "#9c1f55",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Book stitching", "url": "./#/book" },
+    { "name": "My orders", "url": "./#/orders" },
+    { "name": "Size Book", "url": "./#/sizes" }
+  ]
+}
