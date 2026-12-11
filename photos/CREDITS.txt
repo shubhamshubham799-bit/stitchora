@@ -1,0 +1,29 @@
+bridal-1 1759906760638-eeffcb471e53 p Royal Photography
+bridal-2 1677691257363-eebd2abeafec p dras koli
+bridal-3 1721324807083-e9ddaa99310e p Naeem Ad
+bridal-4 1737514996852-e5c32a8d5987 p SKG Photography
+lehenga-1 1794893552686-6dcb717f20df p LA International MakeUp Academy
+lehenga-2 1767955694884-d4bf352c23c2 p Morni Saree
+lehenga-3 1574847872646-abff244bbd87 p Kunal Goswami
+lehenga-4 1724856605022-106d6dd6e842 p Abhishek Sharma
+blouse-1 1787753650892-57cab14854f4 p Uday Ahir
+blouse-2 1787753650893-1324e0f6ac91 p Uday Ahir
+blouse-3 1678705730064-a7ecbab4b3fb p Sabesh Photography LTD
+suit-1 1759840278381-bf7d5e332050 p Subhra Jyoti Paul
+suit-2 1790499401365-24d8268efe7f p The Wandering Frame
+suit-3 1745313452052-0e4e341f326c p Shahenaz India
+suit-4 1741847639057-b51a25d42892 p Shahenaz India
+kurti-1 1766994063823-ed214f883548 p IMANA
+kurti-2 1760287363878-1a09af715b80 p Zayed Ahmed Zadu
+gown-1 1756483509254-3cc48a5a15b2 p iKshana Productions
+gown-2 1763559046515-1b98e82bc6d4 p IMANA
+gown-3 1732511405785-73ad31e59096 p ARTO SURAJ
+craft-1 1673201229733-69d19c5c4a87 l Collab Media
+craft-2 1606501126768-b78d4569d3f9 l Alexander Grey
+craft-3 1718184021018-d2158af6b321 l SIL Group
+craft-4 1470167290877-7d5d3446de4c p Jennifer Burk
+fabric-1 1640767760729-7bfb6ce43ad4 p Cosmin Ursea
+fabric-2 1507434745378-235a6297156b l Rod Long
+fabric-3 1791598638960-7931c1f83290 p Bernd Dittrich
+boutique-1 1441984904996-e0b6ba687e04 l Clark Street Mercantile
+boutique-2 1612423284934-2850a4ea6b0f l Aviv Rachmadian
