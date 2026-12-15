@@ -1,5 +1,5 @@
 // Minimal offline-capable service worker: network-first for pages, cache-first for assets.
-const CACHE = 'stitchora-v4';
+const CACHE = 'stitchora-v5';
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './icon.svg', './manifest.webmanifest'])));
   self.skipWaiting();
